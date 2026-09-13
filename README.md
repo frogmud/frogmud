@@ -1,2 +1,1 @@
-# 🐸
-## Fully rely on good mega ultra design
+# Fully rely on good mega ultra design
